@@ -1,0 +1,32 @@
+Toggle navigation
+numerical-linear-algebra-v2  nbs
+Homework 3
+1. Add shifts to the QR algorithm
+
+Instead of factoring Ak
+ as QkRk
+ (the way the pure QR algorithm without shifts does), the shifted QR algorithms:
+
+i. Get the QR factorization
+Ak−skI=QkRk
+ii. Set
+Ak+1=RkQk+skI
+
+Choose sk=Ak(m,m)
+, an approximation of an eigenvalue of A.
+
+The idea of adding shifts to speed up convergence shows up in many algorithms in numerical linear algebra (including the power method, inverse iteration, and Rayleigh quotient iteration).
+
+def practical_qr(A, iters=10):
+    # Fill method in
+    return Ak, Q
+ 
+This website does not host notebooks, it only renders notebooks available on other websites.
+
+Delivered by Fastly, Rendered by OVHcloud
+
+nbviewer GitHub repository.
+
+nbconvert version: 7.16.6
+
+Rendered a few seconds ago

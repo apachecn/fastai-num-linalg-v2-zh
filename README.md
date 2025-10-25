@@ -1,4 +1,4 @@
-# fast.ai 数值线性代数讲义中文版 v2
+# fast.ai 数值线性代数讲义中文版 v1
 
 > 原文：[fastai/numerical-linear-algebra-v2](https://nbviewer.jupyter.org/github/fastai/numerical-linear-algebra-v2/tree/master/nbs/)
 > 
